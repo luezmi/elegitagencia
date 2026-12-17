@@ -557,7 +557,9 @@
       .callout .x-live .x-live__btns button:is([aria-pressed="true"], .on, .is-active, [aria-selected="true"], [aria-current]) { color: var(--text-primary-on) !important; background: var(--fill-primary) !important; }
       .x-live__yt { display: inline-flex; align-items: center; min-height: var(--tap); min-width: var(--tap); }
       .x-live .x-live__top { color: var(--text-primary); }
-      .callout .x-live .x-live__t { color: var(--text-primary) !important; background: var(--fill-primary-on) !important; opacity: 1 !important; text-shadow: none !important; }
+      .callout .x-live .x-live__t { color: inherit !important; background: transparent !important; opacity: 1 !important; text-shadow: none !important; }
+      .x-live-tg span, .x-live-tg b, .x-live__top span, .x-live__nt, .x-live__lbl { background: transparent !important; box-shadow: none !important; }
+      .x-live-tg, .x-live-tg *, .callout .x-live .x-live__top, .callout .x-live .x-live__top .x-live__t { color: #fff !important; }
       @media (max-width: 899px) {
         .x-hero-compact .hero__copy { padding: 26px 12px 6px; max-width: none; }
         .x-hero-compact .hero__sub { max-width: none; }
@@ -1593,7 +1595,7 @@ html.x-rain.x-night[data-theme]{background-color:#111a28!important}
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797470157" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 15/12/2026: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Uruguaya y Mendoza, en los sorteos Previa, Primera, Matutina, Vespertina y Nocturna" data-fecha="" />
+                <img src="cartel_cabezas_sitio.jpg?v=1797470091" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 15/12/2026: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Uruguaya y Mendoza, en los sorteos Previa, Primera, Matutina, Vespertina y Nocturna" data-fecha="" />
                 <img src="cartel_2026-12-15.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del martes 15/12/2026" data-fecha="2026-12-15" loading="lazy" hidden />
                 <img src="cartel_2026-12-14.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
                 <img src="cartel_2026-12-12.jpg?v=20261215-2130" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
