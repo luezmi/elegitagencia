@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 19:36",
+ "actualizado": "2026-12-18 19:41",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1813,22 +1813,16 @@
        "jockey": "Moreyra Wilson Rosario"
       },
       {
-       "puesto": 3,
+       "puesto": 4,
        "mandil": "11",
        "caballo": "Ad Maiora",
        "jockey": "Peralta Jorge Luis"
       },
       {
-       "puesto": 4,
+       "puesto": 5,
        "mandil": "7",
        "caballo": "Harte Bret",
        "jockey": "Maidana Thomas"
-      },
-      {
-       "puesto": 5,
-       "mandil": "9",
-       "caballo": "Pride And Love",
-       "jockey": "Veliz Jeremías Raúl"
       },
       {
        "puesto": 6,
@@ -1838,18 +1832,24 @@
       },
       {
        "puesto": 7,
+       "mandil": "9",
+       "caballo": "Pride And Love",
+       "jockey": "Veliz Jeremías Raúl"
+      },
+      {
+       "puesto": 8,
        "mandil": "1",
        "caballo": "My Wrecker",
        "jockey": "Yalet Ángel Irineo"
       },
       {
-       "puesto": 8,
+       "puesto": 9,
        "mandil": "2",
        "caballo": "Grand Cat",
        "jockey": "Fernandes Goncalves Francisco"
       },
       {
-       "puesto": 9,
+       "puesto": 10,
        "mandil": "12",
        "caballo": "Tio Sha",
        "jockey": "Bascuñan Rodrigo Daniel"
@@ -1858,13 +1858,13 @@
        "puesto": 10,
        "mandil": "13",
        "caballo": "Buscavidas",
-       "jockey": "Gonzalez Lucas Francisco"
+       "jockey": "González Lucas Francisco"
       },
       {
        "puesto": 11,
        "mandil": "4",
        "caballo": "Dom Jose Flavio",
-       "jockey": "Arce Dario"
+       "jockey": "Arce Darío"
       },
       {
        "puesto": 12,
@@ -1898,11 +1898,6 @@
        "apuesta": "Tercero",
        "mandil": "10",
        "dividendo": "1.70"
-      },
-      {
-       "apuesta": "Tercero",
-       "mandil": "11",
-       "dividendo": "2.15"
       },
       {
        "apuesta": "Imperfecta",
@@ -1952,12 +1947,6 @@
        "dividendo": "$ 1,70"
       },
       {
-       "apu": "",
-       "hit": "01",
-       "combinacion": "11",
-       "dividendo": "$ 2,15"
-      },
-      {
        "apu": "IMP",
        "hit": "02",
        "combinacion": "06-10",
@@ -1976,7 +1965,7 @@
        "dividendo": "$ 184.900,00"
       }
      ],
-     "fuente": "oficial"
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
