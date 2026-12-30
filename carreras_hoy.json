@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 17:53",
+ "actualizado": "2026-12-30 18:04",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1144,15 +1144,15 @@
       },
       {
        "puesto": 3,
-       "mandil": "4",
-       "caballo": "Hubert",
-       "jockey": "Ortega Pavón Eduardo"
-      },
-      {
-       "puesto": 4,
        "mandil": "7",
        "caballo": "Intrepido",
        "jockey": "Monasterolo Iván Eduardo"
+      },
+      {
+       "puesto": 4,
+       "mandil": "4",
+       "caballo": "Hubert",
+       "jockey": "Ortega Pavón Eduardo"
       },
       {
        "puesto": 5,
@@ -1179,9 +1179,132 @@
        "jockey": "Gil Santino"
       }
      ],
-     "dividendos": [],
-     "extracto": [],
-     "fuente": "turfpremium"
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "3",
+       "dividendo": "3.75"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.50"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "8",
+       "dividendo": "2.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "2.10"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "8",
+       "dividendo": "1.95"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "7",
+       "dividendo": "1.40"
+      },
+      {
+       "apuesta": "Exacta",
+       "mandil": "3/8",
+       "dividendo": "36100.00"
+      },
+      {
+       "apuesta": "Trifecta",
+       "mandil": "3/8/7",
+       "dividendo": "90500.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/5",
+       "dividendo": "6200.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "11/3",
+       "dividendo": "21600.00"
+      },
+      {
+       "apuesta": "Doble Place",
+       "mandil": "11/8",
+       "dividendo": "6200.00"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 3,75"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,50"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 2,95"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,10"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "08",
+       "dividendo": "$ 1,95"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "07",
+       "dividendo": "$ 1,40"
+      },
+      {
+       "apu": "EXA",
+       "hit": "02",
+       "combinacion": "03-08",
+       "dividendo": "$ 36.100,00"
+      },
+      {
+       "apu": "TRI",
+       "hit": "03",
+       "combinacion": "03-08-07",
+       "dividendo": "$ 90.500,00"
+      },
+      {
+       "apu": "DBL",
+       "hit": "02",
+       "combinacion": "11-08",
+       "dividendo": "$ 6.200,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "11-05",
+       "dividendo": "$ 6.200,00"
+      },
+      {
+       "apu": "",
+       "hit": "02",
+       "combinacion": "11-03",
+       "dividendo": "$ 21.600,00"
+      }
+     ],
+     "fuente": "oficial"
     },
     {
      "nro": 9,
